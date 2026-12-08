@@ -1,0 +1,17 @@
+{
+  "permission": {
+    "bash": {
+      "Rscript *": "allow",
+      "grep *": "allow",
+      "mv *": "allow",
+      "tail *": "allow",
+      "git add *": "allow",
+      "head *": "allow",
+      "cd *": "allow",
+      "quarto render *": "allow"
+    },
+    "edit": {
+      "*.md": "allow"
+    }
+  }
+}

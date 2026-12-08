@@ -1,0 +1,45 @@
+---
+title: "Assignment Presentation"
+author: "Your Name"
+format:
+  revealjs:
+    slide-number: true
+    embed-resources: true
+editor: visual
+execute:
+  echo: true
+---
+
+```{r}
+#| label: setup
+#| message: false
+
+library(tidyverse)
+library(here)
+```
+
+## Overview
+
+- Key point 1
+- Key point 2
+- Key point 3
+
+## Data
+
+```{r}
+#| label: load-data
+
+# df <- read_csv(here("data", "your_file.csv"))
+```
+
+## Findings
+
+```{r}
+#| label: findings
+
+```
+
+## Summary
+
+- Takeaway 1
+- Takeaway 2

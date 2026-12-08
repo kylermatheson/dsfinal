@@ -1,0 +1,44 @@
+---
+title: "Assignment Report"
+author: "Your Name"
+format:
+  html:
+    toc: true
+    embed-resources: true
+  typst:
+    toc: true
+editor: visual
+execute:
+  echo: true
+---
+
+```{r}
+#| label: setup
+#| message: false
+
+library(tidyverse)
+library(here)
+```
+
+## Introduction
+
+Describe the purpose of this assignment and the data you are working with.
+
+## Data
+
+```{r}
+#| label: load-data
+
+# df <- read_csv(here("data", "your_file.csv"))
+```
+
+## Analysis
+
+```{r}
+#| label: analysis
+
+```
+
+## Conclusion
+
+Summarize your findings here.
